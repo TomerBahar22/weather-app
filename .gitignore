@@ -1,0 +1,7 @@
+.venv
+.idea
+.myfuncs
+.env
+__pycache__
+ssl/
+.pytest_cache

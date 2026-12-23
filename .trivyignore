@@ -1,0 +1,12 @@
+# Accepted findings: Trivy reads this file automatically from the repo root.
+# Each entry expires (exp:), so it comes back and gets re-checked.
+
+# python:3.14.10-slim-trixie ships pip 26.2.2 (latest release, no fix yet). pip bundles these
+# libraries in pip/_vendor and lists them in its SBOM. They only run while pip runs at build
+# time; pip is uninstalled from our final image (Dockerfile). The app's own urllib3 comes from
+# requirements.txt (2.8.0, fixed) and is scanned by the "Trivy dependencies" stage.
+CVE-2026-114613 exp:2026-12-31
+GHSA-6v7p-g79w-8964 exp:2026-12-31
+CVE-2025-47273 exp:2026-12-31
+CVE-2026-97687 exp:2026-12-31
+CVE-2026-97689 exp:2026-12-31
